@@ -1,0 +1,24 @@
+# Secrets (never commit these)
+.env
+.env.*
+!.env.example
+
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info/
+
+# Virtual environments
+.venv/
+venv/
+
+# OS and editor files
+.DS_Store
+.vscode/
+.idea/
+
+# Generated output
+brag-output/
